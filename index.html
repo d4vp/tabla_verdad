@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tabla de Verdad</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <h1>Generador de Tabla de Verdad</h1>
+  <img src="logo.png" alt="logo" class="imagen">
+</header>
+
+<div class="contenedor">
+
+  <section class="panel panel-izq">
+    <h2 class="titulo">Entrada</h2>
+
+    <div id="pantalla">&nbsp;</div>
+
+    <div class="fila-botones">
+      <button class="var" onclick="agregar('p')">p</button>
+      <button class="var" onclick="agregar('q')">q</button>
+      <button class="var" onclick="agregar('r')">r</button>
+    </div>
+
+    <div class="fila-botones">
+      <button class="op" onclick="agregar('¬')" title="Negación (NOT)">¬</button>
+      <button class="op" onclick="agregar('∧')" title="Conjunción (AND)">∧</button>
+      <button class="op" onclick="agregar('∨')" title="Disyunción (OR)">∨</button>
+      <button class="op" onclick="agregar('→')" title="Condicional (IF...THEN)">→</button>
+      <button class="op" onclick="agregar('↔')" title="Bicondicional (IF AND ONLY IF)">↔</button>
+    </div>
+
+    <div class="fila-botones">
+      <button class="grp" onclick="agregar('(')">(</button>
+      <button class="grp" onclick="agregar(')')">)</button>
+      <button class="grp" onclick="agregar('[')">[</button>
+      <button class="grp" onclick="agregar(']')">]</button>
+    </div>
+
+    <div class="fila-botones">
+      <button class="accion" onclick="borrarUltimo()"> Borrar</button>
+      <button class="accion" onclick="limpiar()"> Limpiar</button>
+    </div>
+
+    <button id="generar" onclick="generarTabla()">Generar tabla de verdad</button>
+    <div id="mensaje"></div>
+
+   
+  </section>
+
+  <section class="panel panel-der">
+    <h1>Solucion paso a paso</h1>
+    <div id="resultado">
+    </div>
+  </section>
+
+</div>
+<footer class="creditos">
+  <p class="creditos-titulo">Estudiantes</p>
+  <p>Luis David Pinchao</p>
+  <p>Juan Camilo Delgado</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
